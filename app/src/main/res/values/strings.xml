@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Demo-task</string>
+
+    <!-- Create Task Screen -->
+    <string name="create_task_title">Title</string>
+    <string name="create_task_description">Description</string>
+    <string name="create_task_take_picture">Take Picture</string>
+    <string name="create_task_get_location">Get Location</string>
+    <string name="create_task_create_task">Create Task</string>
+    <string name="create_task_lat_lon">Lat: %1$s, Lon: %2$s</string>
+    <string name="permission_required">Permission required</string>
+    <string name="camera_permission_rationale">The camera is important for this app. Please grant the permission.</string>
+    <string name="location_permission_rationale">The location is important for this app. Please grant the permission.</string>
+    <string name="generic_permission_rationale">This permission is important. Please grant it.</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Task List Screen -->
+    <string name="task_list_create_task">Create Task</string>
+
+    <!-- Task Detail Screen -->
+    <string name="task_detail_latitude">Latitude: %1$s</string>
+    <string name="task_detail_longitude">Longitude: %1$s</string>
+
+    <!-- Errors -->
+    <string name="error_unexpected">An unexpected error occurred</string>
+    <string name="error_no_internet">Couldn\'t reach server. Check your internet connection.</string>
+</resources>
